@@ -1,0 +1,50 @@
+---
+const depoimentos = [
+  {
+    nome: 'Marina R.',
+    duracao: 'Acompanhamento há 8 meses',
+    texto: 'Cheguei exausta de contar calorias. Com a Laura entendi que não precisava me punir para me cuidar. Hoje como de tudo, com muito menos ansiedade.',
+    iniciais: 'MR',
+  },
+  {
+    nome: 'Camila F.',
+    duracao: 'Acompanhamento há 1 ano',
+    texto: 'O que mais me marcou foi não me sentir julgada nenhuma vez. O plano cabe na minha rotina de trabalho e finalmente algo funcionou de verdade.',
+    iniciais: 'CF',
+  },
+  {
+    nome: 'Juliana P.',
+    duracao: 'Acompanhamento há 5 meses',
+    texto: 'Sempre achei que reeducação alimentar era sofrimento. A Laura me mostrou que é o contrário: é ter liberdade e ainda assim me sentir bem.',
+    iniciais: 'JP',
+  },
+];
+---
+<section class="bg-offwhite">
+  <div class="max-w-[1180px] mx-auto px-7 py-[84px]">
+    <div class="text-center max-w-[620px] mx-auto mb-14">
+      <span class="inline-block text-[12.5px] tracking-[0.18em] uppercase text-brown-soft mb-4" data-aos="fade-up">Quem já passou por aqui</span>
+      <h2 class="font-serif font-medium text-[clamp(28px,3.4vw,40px)] leading-[1.18] text-ink [text-wrap:balance]" data-aos="fade-up" data-aos-delay="80">
+        Histórias de quem fez as pazes com a comida
+      </h2>
+    </div>
+
+    <div class="grid gap-6" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">
+      {depoimentos.map((d, i) => (
+        <div class="bg-beige rounded-[22px] p-8 flex flex-col gap-5" data-aos="fade-up" data-aos-delay={i * 80}>
+          <svg width="30" height="30" viewBox="0 0 24 24" fill="#C9B79C"><path d="M7 7h4v4c0 3-2 5-5 5v-2c1.5 0 2.5-1 2.5-3H7V7zm9 0h4v4c0 3-2 5-5 5v-2c1.5 0 2.5-1 2.5-3H16V7z"/></svg>
+          <p class="text-[16.5px] text-ink italic leading-[1.65]">{d.texto}</p>
+          <div class="flex items-center gap-3.5 mt-auto">
+            <div class="w-12 h-12 rounded-full shrink-0 bg-brown/20 flex items-center justify-center font-serif font-semibold text-brown">
+              {d.iniciais}
+            </div>
+            <div>
+              <p class="font-semibold text-ink text-[15.5px]">{d.nome}</p>
+              <p class="text-[13px] text-brown-soft">{d.duracao}</p>
+            </div>
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

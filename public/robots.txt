@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lauramartinsnutricao.com.br/sitemap.xml
